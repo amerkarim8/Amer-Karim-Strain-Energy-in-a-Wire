@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-strain-energy-in-a-wire",
+  "version": "1.0.0",
+  "description": "Strain energy in Arabic: the energy stored in a stretched wire from force and extension, from stress and strain, and from the area under a load-extension graph",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "elasticity", "strain energy", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
